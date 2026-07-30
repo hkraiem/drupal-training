@@ -1,0 +1,48 @@
+# Composer-managed dependencies.
+/vendor/
+
+# Composer-managed Drupal core and contrib (we track composer.json/lock, not the code).
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+
+# Drupal scaffold files that composer regenerates.
+/web/.csslintrc
+/web/.eslintignore
+/web/.eslintrc.json
+/web/.ht.router.php
+/web/.htaccess
+/web/autoload.php
+/web/autoload_runtime.php
+/web/index.php
+/web/INSTALL.txt
+/web/README.md
+/web/robots.txt
+/web/update.php
+/web/sites/README.txt
+/web/sites/development.services.yml
+/web/sites/example.settings.local.php
+/web/sites/example.sites.php
+/web/sites/default/default.services.yml
+/web/sites/default/default.settings.php
+/web/modules/README.txt
+/web/profiles/README.txt
+/web/themes/README.txt
+/.editorconfig
+/.gitattributes
+/recipes/README.txt
+
+# Site-specific settings and secrets.
+/web/sites/*/settings.php
+/web/sites/*/settings.local.php
+
+# User-uploaded content.
+/web/sites/*/files
+
+# Multisite test environment.
+/web/sites/simpletest
+
+# DDEV local runtime artifacts (config.yaml itself IS tracked).
+/.ddev/.gitignore
+/.ddev/db_snapshots
