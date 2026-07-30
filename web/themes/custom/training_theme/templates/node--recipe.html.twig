@@ -1,0 +1,27 @@
+{#
+  Override for the "Recipe" content type only.
+  Everything else (Article, Page, etc.) still falls back to Olivero's node.html.twig.
+#}
+<article{{ attributes.addClass('node--recipe-custom') }}>
+
+  <div style="background:#ffefc2;border:2px solid #e0a800;padding:8px 12px;margin-bottom:12px;font-weight:bold;">
+    This is the custom node--recipe.html.twig template, not Olivero's default node.html.twig.
+  </div>
+
+  <header>
+    {% if label %}
+      <h2><a href="{{ url }}">{{ label }}</a></h2>
+    {% endif %}
+  </header>
+
+  {% if content.field_prep_time_minutes %}
+    <div style="display:inline-block;background:#1a7f37;color:#fff;padding:4px 10px;border-radius:999px;font-size:0.9em;margin-bottom:12px;">
+      {{ content.field_prep_time_minutes }} minutes prep time
+    </div>
+  {% endif %}
+
+  <div{{ content_attributes }}>
+    {{ content|without('field_prep_time_minutes') }}
+  </div>
+
+</article>

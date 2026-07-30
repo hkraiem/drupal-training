@@ -1,0 +1,5 @@
+name: Training Theme
+type: theme
+description: 'Custom theme for the Drupal 11 training project.'
+core_version_requirement: ^10 || ^11
+base theme: olivero
