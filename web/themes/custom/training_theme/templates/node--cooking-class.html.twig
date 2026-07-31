@@ -1,0 +1,29 @@
+{#
+  Override for the "Cooking Class" content type only.
+  Everything else still falls back to Olivero's node.html.twig.
+#}
+<article{{ attributes.addClass('node--cooking-class-custom') }}>
+
+  <header>
+    {% if label %}
+      <h2><a href="{{ url }}">{{ label }}</a></h2>
+    {% endif %}
+  </header>
+
+  {% if content.field_skill_level %}
+    <div style="display:inline-block;background:#1a5f9e;color:#fff;padding:4px 10px;border-radius:999px;font-size:0.9em;margin-bottom:12px;">
+      {{ content.field_skill_level }}
+    </div>
+  {% endif %}
+
+  {% if content.field_duration_minutes %}
+    <div style="display:inline-block;background:#1a7f37;color:#fff;padding:4px 10px;border-radius:999px;font-size:0.9em;margin-bottom:12px;margin-left:6px;">
+      {{ content.field_duration_minutes }} minutes
+    </div>
+  {% endif %}
+
+  <div{{ content_attributes }}>
+    {{ content|without('field_skill_level', 'field_duration_minutes') }}
+  </div>
+
+</article>
