@@ -1,0 +1,9 @@
+uuid: 45ea23cd-2264-4bce-ab80-a2f002160697
+langcode: en
+status: true
+dependencies: {  }
+name: 'Skill Level'
+vid: skill_level
+description: null
+weight: 0
+new_revision: false

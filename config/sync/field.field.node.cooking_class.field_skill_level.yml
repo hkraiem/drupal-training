@@ -1,0 +1,24 @@
+uuid: 96334dfe-cd48-4c26-8dd0-d97b5a0d04e1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_skill_level
+    - node.type.cooking_class
+    - taxonomy.vocabulary.skill_level
+id: node.cooking_class.field_skill_level
+field_name: field_skill_level
+entity_type: node
+bundle: cooking_class
+label: 'Skill Level'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      skill_level: skill_level
+field_type: entity_reference

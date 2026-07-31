@@ -1,0 +1,11 @@
+uuid: 0abaca26-c30f-45e0-a31b-dc631e67d721
+langcode: en
+status: true
+dependencies: {  }
+name: 'Cooking Class'
+type: cooking_class
+description: 'A scheduled cooking class taught by an instructor.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true
