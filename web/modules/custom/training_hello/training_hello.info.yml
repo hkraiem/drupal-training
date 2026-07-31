@@ -1,0 +1,5 @@
+name: Training Hello
+type: module
+description: 'Custom module for Phase 6 — routing, controllers, and hooks.'
+package: Custom
+core_version_requirement: ^10 || ^11

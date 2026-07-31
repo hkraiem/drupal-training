@@ -1,0 +1,7 @@
+training_hello.hello:
+  path: '/training/hello'
+  defaults:
+    _controller: '\Drupal\training_hello\Controller\HelloController::content'
+    _title: 'Hello'
+  requirements:
+    _permission: 'access content'

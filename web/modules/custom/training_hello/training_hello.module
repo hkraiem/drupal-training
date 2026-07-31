@@ -1,0 +1,15 @@
+<?php
+
+/**
+ * @file
+ * Hook implementations for the Training Hello module.
+ */
+
+use Drupal\Core\Form\FormStateInterface;
+
+/**
+ * Implements hook_form_FORM_ID_alter().
+ */
+function training_hello_form_node_recipe_form_alter(array &$form, FormStateInterface $form_state) {
+  $form['field_prep_time_minutes']['widget'][0]['value']['#description'] = t('Tip: most recipes take between 10 and 45 minutes.');
+}
