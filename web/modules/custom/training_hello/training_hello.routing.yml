@@ -5,3 +5,11 @@ training_hello.hello:
     _title: 'Hello'
   requirements:
     _permission: 'access content'
+
+training_hello.tip_suggestion:
+  path: '/training/suggest-tip'
+  defaults:
+    _form: '\Drupal\training_hello\Form\TipSuggestionForm'
+    _title: 'Suggest a Cooking Tip'
+  requirements:
+    _permission: 'submit training tip suggestions'
