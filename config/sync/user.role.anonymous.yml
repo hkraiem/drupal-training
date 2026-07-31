@@ -7,7 +7,6 @@ dependencies:
   module:
     - filter
     - system
-    - training_hello
 _core:
   default_config_hash: Tus1ZTNXKIOnrennR1hnTbc7wUPBXHTUm5UdCpEhJSk
 id: anonymous
@@ -16,5 +15,4 @@ weight: 0
 is_admin: false
 permissions:
   - 'access content'
-  - 'submit training tip suggestions'
   - 'use text format restricted_html'
