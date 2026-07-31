@@ -1,0 +1,3 @@
+services:
+  training_hello.random_tip:
+    class: Drupal\training_hello\Service\RandomTipService
