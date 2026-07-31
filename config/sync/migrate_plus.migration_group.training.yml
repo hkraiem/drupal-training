@@ -1,0 +1,10 @@
+uuid: 795744d3-2db9-4c6d-b476-f019bd12bfb4
+langcode: en
+status: true
+dependencies: {  }
+id: training
+label: training
+description: ''
+source_type: null
+module: null
+shared_configuration: null

@@ -1,0 +1,41 @@
+uuid: 8255b389-f10e-493c-8b90-a767bbe8f745
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: c7c8oupeHBEQkFXVKgdktE8HsHtKyPVPEV5cVUOa7kk
+id: recipes_csv
+class: null
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags: {  }
+migration_group: training
+label: 'Recipes CSV import'
+source:
+  plugin: csv
+  path: modules/custom/training_migrate/data/recipes.csv
+  ids:
+    - id
+  header_row_count: 1
+process:
+  title: title
+  field_prep_time_minutes: prep_time
+  field_ingredients:
+    plugin: explode
+    delimiter: '|'
+    source: ingredients
+  field_category:
+    plugin: entity_generate
+    source: category
+    entity_type: taxonomy_term
+    bundle_key: vid
+    bundle: categories
+    value_key: name
+  type:
+    plugin: default_value
+    default_value: recipe
+destination:
+  plugin: 'entity:node'
+idMap: {  }
+migration_dependencies: {  }
+include: null

@@ -1,0 +1,29 @@
+id: recipes_csv
+label: 'Recipes CSV import'
+migration_group: training
+migration_tags: []
+migration_dependencies: {}
+source:
+  plugin: csv
+  path: modules/custom/training_migrate/data/recipes.csv
+  ids: [id]
+  header_row_count: 1
+process:
+  title: title
+  field_prep_time_minutes: prep_time
+  field_ingredients:
+    plugin: explode
+    delimiter: '|'
+    source: ingredients
+  field_category:
+    plugin: entity_generate
+    source: category
+    entity_type: taxonomy_term
+    bundle_key: vid
+    bundle: categories
+    value_key: name
+  type:
+    plugin: default_value
+    default_value: recipe
+destination:
+  plugin: 'entity:node'
