@@ -1,0 +1,20 @@
+uuid: 734d5060-983b-4605-ba98-d9c4a73e485b
+langcode: en
+status: true
+dependencies:
+  module:
+    - training_capstone
+  theme:
+    - training_theme
+id: training_theme_nextclass
+theme: training_theme
+region: footer_top
+weight: 0
+provider: null
+plugin: training_capstone_next_class
+settings:
+  id: training_capstone_next_class
+  label: 'Next Cooking Class'
+  label_display: visible
+  provider: training_capstone
+visibility: {  }

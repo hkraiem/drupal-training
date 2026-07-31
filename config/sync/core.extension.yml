@@ -45,6 +45,7 @@ module:
   system: 0
   taxonomy: 0
   text: 0
+  training_capstone: 0
   training_hello: 0
   training_migrate: 0
   update: 0

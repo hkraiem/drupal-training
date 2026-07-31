@@ -1,0 +1,5 @@
+name: Training Capstone
+type: module
+description: 'Capstone module for the Drupal 11 training project - Cooking Classes feature.'
+package: Custom
+core_version_requirement: ^10 || ^11

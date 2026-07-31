@@ -1,0 +1,4 @@
+services:
+  training_capstone.upcoming_class:
+    class: Drupal\training_capstone\Service\UpcomingClassService
+    arguments: ['@entity_type.manager']

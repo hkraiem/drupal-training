@@ -1,0 +1,7 @@
+training_capstone.class_registration:
+  path: '/classes/register'
+  defaults:
+    _form: '\Drupal\training_capstone\Form\ClassRegistrationForm'
+    _title: 'Register for a Cooking Class'
+  requirements:
+    _permission: 'register for cooking classes'
