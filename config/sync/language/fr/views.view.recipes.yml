@@ -1,0 +1,6 @@
+description: Recettes
+label: Recettes
+display:
+  default:
+    display_options:
+      title: Recettes

@@ -1,0 +1,9 @@
+uuid: dbb56e80-106e-4189-aab1-e655f3302305
+langcode: en
+status: true
+dependencies: {  }
+id: fr
+label: French
+direction: ltr
+weight: 1
+locked: false
