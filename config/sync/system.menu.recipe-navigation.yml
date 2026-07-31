@@ -1,0 +1,8 @@
+uuid: ccbf7e48-15df-47b8-871e-f04f7c123e5a
+langcode: en
+status: true
+dependencies: {  }
+id: recipe-navigation
+label: 'Recipe Navigation'
+description: ''
+locked: false

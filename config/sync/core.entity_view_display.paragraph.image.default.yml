@@ -1,0 +1,34 @@
+uuid: a95fff51-a6f6-4896-9fa7-dca996b18ce8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.image.field_caption1
+    - field.field.paragraph.image.field_image2
+    - paragraphs.paragraphs_type.image
+  module:
+    - image
+id: paragraph.image.default
+targetEntityType: paragraph
+bundle: image
+mode: default
+content:
+  field_caption1:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_image2:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

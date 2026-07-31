@@ -1,0 +1,10 @@
+uuid: 141c7bd9-c64e-40d9-8244-1c48a2626870
+langcode: en
+status: true
+dependencies: {  }
+id: text
+label: Text
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

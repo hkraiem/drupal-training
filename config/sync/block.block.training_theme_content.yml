@@ -1,0 +1,22 @@
+uuid: 2b2cabfa-90a5-41fa-8c62-d57bf05cb577
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - training_theme
+_core:
+  default_config_hash: erQSEZF2XUjNmgTl0uNRBzmg18ZGXwUcw2FhApoeuHk
+id: training_theme_content
+theme: training_theme
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

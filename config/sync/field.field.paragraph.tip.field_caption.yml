@@ -1,0 +1,19 @@
+uuid: a67e3d41-575d-4e89-bbd7-5326a7c3a5f7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_caption
+    - paragraphs.paragraphs_type.tip
+id: paragraph.tip.field_caption
+field_name: field_caption
+entity_type: paragraph
+bundle: tip
+label: Caption
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

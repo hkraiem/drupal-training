@@ -1,0 +1,23 @@
+uuid: e1fd50fd-ebd0-44a7-ac4c-d0e789765d61
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:b02ecfec-5b19-42ae-837d-56e02fc6da98'
+  module:
+    - block_content
+  theme:
+    - training_theme
+id: training_theme_aboutthistrainingsite_3
+theme: training_theme
+region: sidebar
+weight: 0
+provider: null
+plugin: 'block_content:b02ecfec-5b19-42ae-837d-56e02fc6da98'
+settings:
+  id: 'block_content:b02ecfec-5b19-42ae-837d-56e02fc6da98'
+  label: ' About This Training Site'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility: {  }

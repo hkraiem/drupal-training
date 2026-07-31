@@ -1,0 +1,44 @@
+uuid: c0dcf618-0f9a-4372-ae67-9d6bb984ecb7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.tip.field_caption
+    - field.field.paragraph.tip.field_image
+    - field.field.paragraph.tip.field_tip_text
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.tip
+  module:
+    - image
+id: paragraph.tip.default
+targetEntityType: paragraph
+bundle: tip
+mode: default
+content:
+  field_caption:
+    type: string_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_image:
+    type: image_image
+    weight: 1
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_tip_text:
+    type: string_textarea
+    weight: 0
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

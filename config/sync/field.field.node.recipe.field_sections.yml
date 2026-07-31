@@ -1,0 +1,41 @@
+uuid: 0a08c18e-1328-407d-9554-b07af82244ea
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sections
+    - node.type.recipe
+    - paragraphs.paragraphs_type.image
+    - paragraphs.paragraphs_type.text
+    - paragraphs.paragraphs_type.tip
+  module:
+    - entity_reference_revisions
+id: node.recipe.field_sections
+field_name: field_sections
+entity_type: node
+bundle: recipe
+label: 'Content sections'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      text: text
+      image: image
+      tip: tip
+    negate: 0
+    target_bundles_drag_drop:
+      image:
+        weight: 4
+        enabled: true
+      text:
+        weight: 3
+        enabled: true
+      tip:
+        weight: 4
+        enabled: true
+field_type: entity_reference_revisions

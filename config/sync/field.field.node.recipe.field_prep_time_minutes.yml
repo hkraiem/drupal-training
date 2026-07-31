@@ -1,0 +1,23 @@
+uuid: 68e2bc6c-410e-4ee9-8228-2832de774e0f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_prep_time_minutes
+    - node.type.recipe
+id: node.recipe.field_prep_time_minutes
+field_name: field_prep_time_minutes
+entity_type: node
+bundle: recipe
+label: 'Prep time (minutes)'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

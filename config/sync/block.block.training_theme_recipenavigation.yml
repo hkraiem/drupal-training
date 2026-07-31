@@ -1,0 +1,25 @@
+uuid: 145c911b-8eb2-400b-b4ed-6573f66ea5af
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.recipe-navigation
+  module:
+    - system
+  theme:
+    - training_theme
+id: training_theme_recipenavigation
+theme: training_theme
+region: secondary_menu
+weight: 0
+provider: null
+plugin: 'system_menu_block:recipe-navigation'
+settings:
+  id: 'system_menu_block:recipe-navigation'
+  label: 'Recipe Navigation'
+  label_display: visible
+  provider: system
+  level: 1
+  depth: null
+  expand_all_items: false
+visibility: {  }

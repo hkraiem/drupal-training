@@ -1,0 +1,42 @@
+uuid: c328429a-9e29-499b-8422-642b32f38444
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.tip.field_caption
+    - field.field.paragraph.tip.field_image
+    - field.field.paragraph.tip.field_tip_text
+    - paragraphs.paragraphs_type.tip
+  module:
+    - image
+id: paragraph.tip.default
+targetEntityType: paragraph
+bundle: tip
+mode: default
+content:
+  field_caption:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_image:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_tip_text:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }
