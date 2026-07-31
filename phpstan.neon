@@ -1,0 +1,10 @@
+parameters:
+  level: 5
+  paths:
+    - web/modules/custom
+  ignoreErrors:
+    -
+      # `new static()` inside ::create() is Drupal's own DI factory idiom,
+      # used identically throughout core (ContainerFactoryPluginInterface,
+      # ContainerInjectionInterface). Not a real bug in this codebase.
+      identifier: new.static
